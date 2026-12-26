@@ -1,0 +1,11 @@
+# VoxFlow - Minimal Production Dependencies
+# Uses PySide6-Essentials (excludes QtWebEngine/Chromium/3D bloat) to keep bundle lean.
+# Uses native Windows ctypes APIs for global hotkeys, clipboard, and text insertion.
+# Uses onnxruntime (pulled by faster-whisper) for Silero VAD instead of PyTorch (saves >2 GB).
+
+PySide6-Essentials>=6.7.0
+faster-whisper>=1.1.0
+sounddevice>=0.4.6
+numpy>=1.26.0
+psutil>=5.9.0
+

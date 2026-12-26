@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Build & Packaging Artifacts (publish installers via GitHub Releases)
+build/
+dist/
+*.spec.bak
+
+# Local Runtime Data, Logs, Models & Audio
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.part
+*.wav
+models/
+vad/
+bootstrap.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
